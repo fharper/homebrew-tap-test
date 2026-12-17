@@ -1,5 +1,5 @@
 cask "rain" do
-  version "1.0b2"
+  version "1.0b3"
   sha256 "b900c8f5b8cfadd2c2ad8635623a2f60e5a383ab241aca111b26da6ab0309dfc"
 
   url "https://github.com/fharper/rain-tap-test/releases/download/v#{version}/rain.app.zip"
