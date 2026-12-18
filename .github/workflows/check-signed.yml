@@ -1,10 +1,10 @@
 ---
 name: Check Signed Commits
-on: [pull_request_target]
+on: [pull_request]
 
 permissions:
   contents: read
-  pull-requests: write
+  pull-requests: read
 
 jobs:
   signed-commits-check:
