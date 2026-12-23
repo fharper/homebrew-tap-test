@@ -1,0 +1,12 @@
+---
+name: Probe broken
+on: workflow_dispatch
+
+permissions:
+  contents: read
+
+jobs:
+  broken:
+    runs-on: ubuntu-latst
+    steps:
+      - run: echo probe
