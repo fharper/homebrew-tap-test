@@ -1,0 +1,12 @@
+---
+name: Probe valid
+on: workflow_dispatch
+
+permissions:
+  contents: read
+
+jobs:
+  valid:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo probe
